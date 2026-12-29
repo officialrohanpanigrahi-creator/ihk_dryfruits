@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ihk-ivory: #FAF7F2;
+  --ihk-sand: #F2ECE1;
+  --ihk-espresso: #1C140D;
+  --ihk-espresso-deep: #2B1F14;
+  --ihk-saffron: #C88A2E;
+  --ihk-saffron-hover: #B37722;
+  --ihk-sage: #4A6B4D;
+  --ihk-border: #E4D9C8;
+  --ihk-muted: #6B5D50;
+  --ihk-error: #A63A2B;
+  --wh-root-padding: 48px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@media (max-width: 599px) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --wh-root-padding: 20px;
   }
 }
 
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--ihk-ivory);
+  color: var(--ihk-espresso);
+  font-family: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-nord {
+  font-family: var(--font-nord), "Nord", sans-serif;
+}
+
+.font-instrument-sans {
+  font-family: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+}
+
+.font-instrument-serif {
+  font-family: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+}
+
+/* Marquee animation matching editorial announcement ticker */
+@keyframes wh-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.wh-announcement-track {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: wh-marquee 32s linear infinite;
+}
+
+.wh-announcement-track:hover {
+  animation-play-state: paused;
+}
+
+/* Hide scrollbars cleanly while keeping swipe/scroll ergonomics */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
