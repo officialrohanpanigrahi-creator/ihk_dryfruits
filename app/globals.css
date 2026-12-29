@@ -12,6 +12,13 @@
   --ihk-muted: #6B5D50;
   --ihk-error: #A63A2B;
   --wh-root-padding: 48px;
+  --ihk-header-height: 96px;
+}
+
+@media (min-width: 1080px) {
+  :root {
+    --ihk-header-height: 104px;
+  }
 }
 
 @media (max-width: 599px) {

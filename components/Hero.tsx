@@ -67,7 +67,7 @@ export default function Hero() {
     <section
       ref={heroRef}
       data-testid="ihk-hero"
-      className="relative -mt-[94px] min-[1080px]:-mt-[102px] flex h-[100svh] min-h-[600px] w-full items-end overflow-hidden bg-[#1C140D]"
+      className="sticky top-0 z-0 -mt-[96px] min-[1080px]:-mt-[104px] flex h-[100svh] min-h-[600px] w-full items-end overflow-hidden bg-[#1C140D]"
     >
       {/* Full-Bleed Editorial Dry Fruits Visual */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -87,12 +87,12 @@ export default function Hero() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "linear-gradient(180deg, rgba(28, 20, 13, 0.52) 0%, rgba(28, 20, 13, 0.18) 38%, rgba(28, 20, 13, 0.86) 100%)",
+            "linear-gradient(180deg, rgba(28, 20, 13, 0.56) 0%, rgba(28, 20, 13, 0.2) 38%, rgba(28, 20, 13, 0.88) 100%)",
         }}
       />
 
       {/* Bottom-Left Editorial Overlay Card */}
-      <div className="relative z-10 mx-auto w-full max-w-[1440px] px-[20px] min-[600px]:px-[var(--wh-root-padding)] pb-[40px] min-[600px]:pb-[56px] min-[1080px]:pb-[72px] pt-[120px]">
+      <div className="relative z-10 mx-auto w-full max-w-[1440px] px-[20px] min-[600px]:px-[var(--wh-root-padding)] pb-[40px] min-[600px]:pb-[56px] min-[1080px]:pb-[72px] pt-[144px]">
         <div className="max-w-[740px]">
           <p
             data-hero-stagger
